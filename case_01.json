@@ -1,0 +1,388 @@
+{
+  "title": "The Map on Lantern Lane",
+  "intro": "Kapoor Antiquarian Books, Lantern Lane. On the morning of 15 August, the shop's prize possession, a hand-drawn 1911 river map, was found to be a fake. An appraiser had confirmed the real one at 18:30 the evening before. The shop closed at 20:00. Someone came back. Three people had a way in: Meera Sethi (manager), Dev Rao (restorer) and Farid Khan (researcher).",
+  "max_questions": 20,
+  "documents": [
+    {
+      "id": "D01",
+      "title": "Appraiser's report, 15 August",
+      "text": "Dr. Iyer, appraiser. 14 August, 18:30: map examined in its display case and confirmed genuine; note the wormhole in the lower left corner. 15 August, 09:40: the map in the case is a skilled copy on modern paper, with no wormhole. The display case is screwed shut. Opening it, swapping the map and closing it again would take at least ten minutes.",
+      "events": [
+        {
+          "t": "18:30",
+          "label": "Appraiser confirms the map is real"
+        }
+      ],
+      "facts": [
+        {
+          "type": "genuine",
+          "at": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "Door entry log, 14 August",
+      "text": "Back door card reader, battery powered, 14 August. 20:01 all staff out, door locked. 20:38 IN, card 03 (Farid Khan). 20:52 OUT, card 03. 21:12 IN, card 02 (Meera Sethi). 21:24 OUT, card 02. No other entries until 08:55 on 15 August.",
+      "events": [
+        {
+          "t": "20:38",
+          "label": "Farid's card opens the door"
+        },
+        {
+          "t": "20:52",
+          "label": "Farid's card leaves"
+        },
+        {
+          "t": "21:12",
+          "label": "Meera's card opens the door"
+        },
+        {
+          "t": "21:24",
+          "label": "Meera's card leaves"
+        }
+      ],
+      "facts": [
+        {
+          "type": "door",
+          "card": "03",
+          "owner": "Farid Khan",
+          "in": "20:38",
+          "out": "20:52"
+        },
+        {
+          "type": "door",
+          "card": "02",
+          "owner": "Meera Sethi",
+          "in": "21:12",
+          "out": "21:24"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "title": "Chat between Meera and Dev, 14 August",
+      "text": "14 August. Dev, 16:47: Left my entry card at home, can I borrow yours to fetch glue from the store room? Meera, 16:48: Sure, it's on my desk. Meera, 19:55: Do you still have my card? Dev, 19:58: Oops yes, will give it back tomorrow!",
+      "events": [
+        {
+          "t": "19:58",
+          "label": "Dev still has Meera's card"
+        }
+      ],
+      "facts": [
+        {
+          "type": "card_lent",
+          "card": "02",
+          "person": "Dev Rao"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "Cafe receipt, 14 August",
+      "text": "Blue Kettle Cafe, 14 August, 21:05. One filter coffee, one lemon cake. Paid by phone: Meera Sethi. The cafe is 6 km from Lantern Lane.",
+      "events": [
+        {
+          "t": "21:05",
+          "label": "Meera pays at a cafe 6 km away"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "id": "D05",
+      "title": "Interview confirmation email, 14 August",
+      "text": "To Meera Sethi, from Harbour Rare Books. Thank you for attending your video interview for the manager position on 14 August, 21:00 to 21:40. Our panel enjoyed speaking with you on camera throughout.",
+      "events": [
+        {
+          "t": "21:00",
+          "label": "Meera is on camera until 21:40"
+        }
+      ],
+      "facts": [
+        {
+          "type": "elsewhere",
+          "person": "Meera Sethi",
+          "from": "21:00",
+          "to": "21:40"
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "title": "Cab receipt, 14 August",
+      "text": "CityCab, 14 August. Passenger: Dev Rao. Trip 1: dropped at Lantern Lane, 21:08. Trip 2: picked up at Lantern Lane, 21:31. Note from driver: passenger carrying a long cardboard tube.",
+      "events": [
+        {
+          "t": "21:08",
+          "label": "Cab drops Dev at Lantern Lane"
+        },
+        {
+          "t": "21:31",
+          "label": "Cab collects Dev"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "id": "D07",
+      "title": "Art supply invoice, 3 August",
+      "text": "Paper and Pigment Supplies, 3 August. Customer: Dev Rao, personal account, not billed to the shop. One large sheet of antique-toned cotton paper, brown ink, tea-stain finish.",
+      "events": [],
+      "facts": []
+    },
+    {
+      "id": "D08",
+      "title": "Loan reminder email, 12 August",
+      "text": "To Dev Rao, 12 August. Final reminder: your overdue loan of Rs 4,00,000 must be repaid by 16 August. No further extension will be given.",
+      "events": [],
+      "facts": []
+    },
+    {
+      "id": "D09",
+      "title": "Photo file details, 14 August",
+      "text": "Photo found on Farid Khan's phone. Taken 14 August, 20:51, inside Kapoor Antiquarian Books. Shows the map in its closed display case. The wormhole in the lower left corner is clearly visible.",
+      "events": [
+        {
+          "t": "20:51",
+          "label": "Farid's photo shows the real map"
+        }
+      ],
+      "facts": [
+        {
+          "type": "genuine",
+          "at": "20:51"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "title": "Power cut notice, 14 August",
+      "text": "Electricity board notice. Planned power cut, Lantern Lane area, 14 August, 21:10 to 21:25. Security cameras without a battery will not record. This notice was emailed to all shop staff on 11 August.",
+      "events": [
+        {
+          "t": "21:10",
+          "label": "Power cut begins, cameras go off"
+        }
+      ],
+      "facts": []
+    }
+  ],
+  "suspects": [
+    {
+      "id": "meera",
+      "name": "Meera Sethi",
+      "persona": "Shop manager. Precise, protective of the shop, irritated by sloppy questions.",
+      "goal": "Help find the map, but hide that you are looking for another job.",
+      "deflect": "I don't see what that has to do with the map.",
+      "memories": [
+        {
+          "id": "M1",
+          "topic": "where were you last night evening alibi 21:00 cafe home",
+          "truth": "I was at the Blue Kettle Cafe on a video interview with a rival bookshop.",
+          "says": "I was out having coffee. My evenings are my own business.",
+          "unlock": [
+            "D05"
+          ],
+          "admits": "Fine. I was interviewing with Harbour Rare Books, on camera until 21:40. Please don't tell Mr. Kapoor."
+        },
+        {
+          "id": "M2",
+          "topic": "entry card key door access 21:12 log borrow",
+          "truth": "Dev borrowed my entry card that afternoon and did not return it.",
+          "says": "My card? I didn't have it that night. I should have reported that.",
+          "unlock": [
+            "D02",
+            "D03"
+          ],
+          "admits": "Dev borrowed my card that afternoon. He said he would return it the next day."
+        },
+        {
+          "id": "M3",
+          "topic": "discover fake map morning found",
+          "truth": "I noticed the missing wormhole in the morning and called the appraiser.",
+          "says": "I opened up at 08:55 and the corner looked wrong. The wormhole was gone, so I called Dr. Iyer.",
+          "unlock": [],
+          "admits": ""
+        },
+        {
+          "id": "M4",
+          "topic": "farid relationship trust opinion researcher",
+          "truth": "I refused Farid permission to photograph the map.",
+          "says": "Farid is harmless but pushy. I told him twice that he couldn't photograph the map.",
+          "unlock": [],
+          "admits": ""
+        },
+        {
+          "id": "M5",
+          "topic": "dev relationship trust opinion restorer money",
+          "truth": "Dev has seemed worried about money lately.",
+          "says": "Dev is gifted. He has been distracted this month, always checking his phone.",
+          "unlock": [],
+          "admits": ""
+        }
+      ],
+      "role": "manager"
+    },
+    {
+      "id": "dev",
+      "name": "Dev Rao",
+      "persona": "Restorer. Charming, talkative, over-explains when he is nervous.",
+      "goal": "Avoid being caught. Point the detective towards Farid, without inventing evidence.",
+      "deflect": "Honestly, I just fix old paper. You should ask the others.",
+      "memories": [
+        {
+          "id": "V1",
+          "topic": "where were you last night evening alibi 21:00 home cab lantern lane",
+          "truth": "I took a cab to the shop, went in during the power cut and swapped the map.",
+          "says": "At home all evening. I made dinner and slept early.",
+          "unlock": [
+            "D06"
+          ],
+          "admits": "All right, I went back to Lantern Lane. I had left some tools behind. That isn't a crime."
+        },
+        {
+          "id": "V2",
+          "topic": "entry card borrow meera key door access",
+          "truth": "I kept Meera's entry card so the log would show her name.",
+          "says": "I have my own card. Check the log, I'm not on it.",
+          "unlock": [
+            "D03"
+          ],
+          "admits": "Yes, I borrowed Meera's card. I forgot to give it back, that's all."
+        },
+        {
+          "id": "V3",
+          "topic": "copy fake forge paper ink invoice supplies make",
+          "truth": "I made the copy with paper and ink that I bought on 3 August.",
+          "says": "A copy that good takes weeks. I wouldn't know who could do it.",
+          "unlock": [
+            "D07"
+          ],
+          "admits": "I bought that paper for practice. Restorers practise. It proves nothing."
+        },
+        {
+          "id": "V4",
+          "topic": "money loan debt financial trouble",
+          "truth": "I owe Rs 4,00,000 and planned to sell the map to repay it.",
+          "says": "Money? I get by, same as anyone.",
+          "unlock": [
+            "D08"
+          ],
+          "admits": "I have a loan. Lots of people have loans."
+        },
+        {
+          "id": "V5",
+          "topic": "farid relationship trust opinion researcher suspect",
+          "truth": "I know Farid badly wanted photographs of the map, and I want him blamed.",
+          "says": "Farid was obsessed with that map. If I were you, I'd ask where he was.",
+          "unlock": [],
+          "admits": ""
+        },
+        {
+          "id": "V6",
+          "topic": "power cut camera electricity notice",
+          "truth": "I chose that night because the cameras would be off.",
+          "says": "There was a power cut? First I've heard of it.",
+          "unlock": [
+            "D10"
+          ],
+          "admits": "Right, the staff email. I must have skimmed it."
+        },
+        {
+          "id": "V7",
+          "topic": "carrying cardboard tube driver cab",
+          "truth": "The real map was inside the tube.",
+          "says": "A tube? I carry paper samples all the time.",
+          "unlock": [],
+          "admits": "",
+          "secret": true
+        }
+      ],
+      "role": "restorer"
+    },
+    {
+      "id": "farid",
+      "name": "Farid Khan",
+      "persona": "Visiting researcher. Nervous, polite, easily flustered.",
+      "goal": "Help, but hide that you went back to photograph the map without permission.",
+      "deflect": "I'm sorry, I really don't know.",
+      "memories": [
+        {
+          "id": "F1",
+          "topic": "where were you last night evening alibi 20:38 shop return entry card door",
+          "truth": "I went back at 20:38 and photographed the map without permission.",
+          "says": "I, um, went for a walk after closing. Nowhere special.",
+          "unlock": [
+            "D02",
+            "D09"
+          ],
+          "admits": "I went back in to photograph the map. Only photograph it! I left just before nine and the map was still there."
+        },
+        {
+          "id": "F2",
+          "topic": "photo photograph phone picture camera permission",
+          "truth": "I took a photo at 20:51, and it shows the wormhole.",
+          "says": "Meera doesn't allow photographs. I know the rule.",
+          "unlock": [
+            "D09"
+          ],
+          "admits": "Yes, that's my photo. Look at the corner. You can see the wormhole, so it was the real map."
+        },
+        {
+          "id": "F3",
+          "topic": "dev relationship trust opinion restorer tube",
+          "truth": "I saw Dev measuring the map last week.",
+          "says": "Dev was measuring the map last week. He said it was for a new frame.",
+          "unlock": [],
+          "admits": ""
+        },
+        {
+          "id": "F4",
+          "topic": "meera relationship trust opinion manager",
+          "truth": "Meera is strict but honest.",
+          "says": "Meera is strict, but she loves that shop. I can't imagine her hurting it.",
+          "unlock": [],
+          "admits": ""
+        },
+        {
+          "id": "F5",
+          "topic": "map why important research value",
+          "truth": "My thesis depends on the map.",
+          "says": "It's the only record of the old river course. My whole thesis depends on it.",
+          "unlock": [],
+          "admits": ""
+        }
+      ],
+      "role": "researcher"
+    }
+  ],
+  "solution": {
+    "culprit": "dev",
+    "proof": {
+      "He was at the scene": [
+        "D06"
+      ],
+      "He had the card that opened the door": [
+        "D03"
+      ],
+      "He had a motive or the materials": [
+        "D07",
+        "D08"
+      ]
+    },
+    "explanation": "Dev bought antique-toned paper and made a copy. He kept Meera's card, chose the night of a power cut, and took a cab to the shop at 21:08. Meera's card opened the door from 21:12 to 21:24, long enough for the swap, but Meera was on camera in an interview 6 km away. Farid's 20:51 photo shows the real map, and he left one minute later, too soon to have swapped it. Dev left in a cab at 21:31 with a long cardboard tube."
+  },
+  "context": {
+    "people": [
+      "Dev Rao",
+      "Meera Sethi",
+      "Farid Khan"
+    ],
+    "place": "Kapoor Antiquarian Books",
+    "street": "Lantern Lane",
+    "date": "2026-08-14",
+    "short": "map",
+    "parcel": "a long cardboard tube"
+  }
+}

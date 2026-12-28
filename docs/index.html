@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Lane: a detective game</title>
+<meta name="description" content="Search the archive, question suspects who lie, and prove who did it.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="scene" aria-hidden="true"></div>
+  <div class="masthead">
+    <h1 id="title">Opening the case file</h1>
+    <p id="intro"></p>
+    <div class="actions">
+      <button class="primary" id="begin">Start investigating</button>
+      <button id="new-case">Write me a new case</button>
+      <button id="first-case">Restart first case</button>
+    </div>
+  </div>
+</header>
+<div id="desk">
+  <section class="evening" aria-labelledby="evening-title">
+    <h2 id="evening-title">The evening so far</h2>
+    <p id="events-empty">Find documents from the night of the theft and their times appear here.</p>
+    <ol id="events"></ol>
+  </section>
+  <main>
+    <section class="archive" aria-labelledby="query-label">
+      <form id="search">
+        <label for="query" id="query-label">Search the documents</label>
+        <div class="row"><input id="query" autocomplete="off" maxlength="200"><button class="primary">Search</button></div>
+      </form>
+      <div class="switch" role="group" aria-label="Documents to list">
+        <button id="view-results" aria-pressed="true">Results</button>
+        <button id="view-kept" aria-pressed="false">Case file (0)</button>
+      </div>
+      <div id="documents" aria-live="polite"></div>
+      <button class="accuse" id="accuse-open">Make an accusation</button>
+    </section>
+    <section class="room" aria-label="Interview room">
+      <div id="suspects" role="group" aria-label="Choose who to question"></div>
+      <div id="stage"></div>
+      <div id="talk" aria-live="polite"></div>
+      <form id="ask">
+        <div id="prompts"></div>
+        <label for="question" id="ask-label" class="hidden">Ask a question</label>
+        <div class="row"><input id="question" autocomplete="off" maxlength="400"><button class="primary" id="ask-button">Ask</button></div>
+        <p id="left"></p>
+      </form>
+    </section>
+    <section class="mind" aria-labelledby="mind-title">
+      <h2 id="mind-title">Behind the answer</h2>
+      <label class="check"><input type="checkbox" id="reveal"> <span>Show their thinking (contains spoilers)</span></label>
+      <label class="check" id="checker-option" hidden><input type="checkbox" id="checker"> <span>Use the checker agent (slower)</span></label>
+      <div id="steps"></div>
+      <p id="models"></p>
+    </section>
+  </main>
+</div>
+<dialog id="accusation" aria-labelledby="accusation-title">
+  <form method="dialog" id="accuse-form">
+    <div id="stamp" hidden>Case closed</div>
+    <h2 id="accusation-title">Who took it?</h2>
+    <div id="accuse-who" class="who"></div>
+    <h3>Your proof, up to 5 documents</h3>
+    <div id="accuse-docs"></div>
+    <p id="verdict" role="status"></p>
+    <div class="row end"><button value="cancel" id="accuse-close">Keep investigating</button><button class="primary" id="accuse-send" value="send">Accuse</button></div>
+  </form>
+</dialog>
+<script src="art.js"></script>
+<script src="engine.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
